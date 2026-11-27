@@ -24,7 +24,7 @@ integrar um time que valorize o crescimento profissional e o desenvolvimento de
 novos talentos.
 
 >## Ricardo Eugênio de Andrade - 52 anos , morador de São Paulo -Capital.
-#### Possuo experiencia na area de desenho mecânico(AUTOCAD 2 E 3 d) , desenhista projetista , conhecimento na area de mecânica indústrial e mecanica automotiva.
+#### Possuo experiencia na area de desenho mecânico(AUTOCAD 2 E 3 d) , desenhista projetista , conhecimento na area de mecânica indústrial e mecanica automotiva , análise de dados , anteligência artifial.
 ## Conhecimento Acadêmico
 #### Escola Senai Ary Torres "Desenho técnico mecânico"  realizado em 1998.
 #### Escola Senai Suico Brasileiro " Curso de Auto Cad 3D" realizado em 2004.
