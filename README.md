@@ -29,6 +29,7 @@ Meu foco é transformar grandes volumes de dados brutos e bases públicas em ind
 ### 🎓 Formação & Certificações Principais
 
 * **Bacharelado em Engenharia da Computação** — Univesp *(em andamento)*
+* **Bacharelado em Tecnologia da Informação com Ênfase em IOT * — Univesp *(06/2022)*
 * **Tecnólogo em Automação Industrial** — Estácio *(concluído)*
 * **AWS Certified Cloud Practitioner** — Amazon Web Services *(10/2025)*
 * **Formação em Banco de Dados, Back-End e IA Generativa** — Senai Ipiranga
