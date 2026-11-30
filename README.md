@@ -1,67 +1,44 @@
->## Sobre mim ***Meu nome é Ricardo Eugênio de Andrade , casado , sem filhos 
->morador de São PAulo -Capital.
->Gosto de Filmes, tenis de mesa , assuntos diversos , navegar na internet.
->Sou dono de "Pets de 4 rodas" Tenho um Onix 2020 e Passat 1976. Ambos me dão muito trabalhoe e também alegria.
->Sou colaborativo, gosto de pessoas, trabalho em grupo, empatico e resiliente.
-Busco oportunidade de estágio na área de Tecnologia da Informação. Atualmente, sou 
-estudante de Engenharia da Computação pela Univesp e venho aprimorando minha 
-formação por meio de cursos práticos em Desenvolvimento Front-End, Back-End, 
-Banco de Dados, Computação em Nuvem e Inteligência Artificial Generativa pelo 
-Senai Ipiranga. 
-Sou um profissional com perfil proativo, analítico e orientado a resultados, sempre 
-em busca de aprendizado contínuo. Possuo certificações em Excel básico, Power BI, 
-Cibersegurança introdutória, Gestão de Projetos, SAP para iniciantes, AutoCAD, 
-SolidWorks, ESG e Inglês nível B1. Essa combinação de conhecimentos me permite 
-atuar de forma ampla, técnica e colaborativa, contribuindo para soluções tecnológicas 
-inovadoras e sustentáveis. 
-Tenho facilidade em trabalho em equipe, comunicação eficaz e resolução de 
-problemas. Busco aplicar minhas habilidades em projetos de tecnologia, 
-especialmente nas áreas de desenvolvimento de software, cloud computing e 
-automação de processos. 
-Coloco-me à disposição para uma entrevista, onde poderei detalhar minha trajetória, 
-competências e motivações. Agradeço desde já pela atenção e pela oportunidade de 
-integrar um time que valorize o crescimento profissional e o desenvolvimento de 
-novos talentos.
+# Olá! Eu sou o Ricardo Eugênio de Andrade 👋
 
->## Ricardo Eugênio de Andrade - 52 anos , morador de São Paulo -Capital.
-#### Possuo experiencia na area de desenho mecânico(AUTOCAD 2 E 3 d) , desenhista projetista , conhecimento na area de mecânica indústrial e mecanica automotiva , análise de dados , anteligência artifial.
-## Conhecimento Acadêmico
-#### Escola Senai Ary Torres "Desenho técnico mecânico"  realizado em 1998.
-#### Escola Senai Suico Brasileiro " Curso de Auto Cad 3D" realizado em 2004.
-#### Escola Senai Ary Torres " Curso de Mecânica Automotiva " realizado em 2004/2005.
-#### Curso de Catia V5R20 "Escola Vr Estudio" realizado em 2011.
-#### Curso de Ingles "Projeto Ingles para São Paulo" módulo 1 realizado em 2010 (6 meses).
-#### Curso de Ingles "Projeto Ingles para São Paulo" módulo 2 realizado em 2010 (6 meses).
-#### Curso de Ingles "Projeto Ingles para São Paulo" módulo 3 realizado em 2011 (6 meses).
-#### Curso de Solid Works " Senai Leopodina" realizado em 2015.
-#### Curso de Gestã de Projetos "FMU" realizado em 2017 ( 2 meses).
-#### Curso de Auto Cad "Escola de Teatro São Paulo" realizado em 2019 ( 3 meses).
-#### Curso de "APP INVENTOR "RECODE" realizad0 EM 2022 ( 2 meses).
-#### Senai Ipiranga " Curso de Desenvolvedor Front End" realizado em   2023/2024.
-#### Senai Ipiranga " Curso de Power BI " realizado em 2023.
-#### Senai (On Line) " Curso de Excel Básico" realizado em 2023.
-#### Santander Academy " Curso de Python Básico"  realizado em 2024.
-#### Senai (On Line) " Cursos de Introdução a Cibersegurança" realizado em 2024.
-#### DIO " Curso de Engenharia de Pronpt" realizado em 2024.
-#### Escola "Grandes Projetos"  "Curso de SAP Introdutório" realizado em 2024.
-#### Curso de " AWS REstart" Escola da Nuvem realizado em 2024/2025.
-#### Senai Ipiranga  " Curso de Back End " realizado em 2025.
-#### Senai Ipiranga  " Curso de Banco de Dados " realizado em 2025.
-#### Senai Ipiranga  " Curso de IA Generativa "  realizado em 2025.
-#### Curso "IA Generativa + Python para Amazon Bedrock " realizado em 2025.
->## Curso Técnico
-#### Escola Senai Ary Torres "Técnico em Desenhos e Projetos" realizado em 1999/2001.
->## Curso Tecnólogo
-#### Tecnólogo em Automação Industrial "Estàcio Uniradial" realizado em 2007/2010.
->## Curso superior
-#### Engenharia da Computação "Univesp" estudando atualmente 2020/2026.
->## Certificação
-#### "AWS CLOUD PRACTITIONER" 10/2025.
->## Feiras / Eventos / Hackathons / Congressos.
-#### Campus Party 2023.
-#### AWS Summit 2025.
-#### Expo CIEE 2025.
-#### Hackathon " Escola da Nuvem / AWS + Empresas Parceiras 2025.
-#### Summit " Escola da Nuvem / Darede 2025.
+**Analista de Dados Júnior | Business Intelligence (BI) | SQL • Python • Power BI • AWS Cloud**
+
+Sou profissional de Dados e BI morador de São Paulo/SP, atualmente atuando com Ciências de Dados na **Fundação Seade**, graduando em **Engenharia da Computação (Univesp)** e certificado **AWS Cloud Practitioner**. 
+
+Meu foco é transformar grandes volumes de dados brutos e bases públicas em indicadores confiáveis para tomada de decisão, unindo engenharia de dados (ETL), modelagem dimensional e storytelling visual.
+
+---
+
+### 🚀 Projetos em Destaque
+
+* 📊 **[Painel de Perfil, Evolução e Transição dos MEIs — Sorocaba/SP](https://github.com)**
+  * Análise de **100.000 registros públicos** da Receita Federal (2009–2026) utilizando **SQL**, auditoria ETL, modelagem **Star Schema** e **Power BI (DAX)**.
+* ⚙️ **[Pipeline ETL, Higienização de CNPJ e Processamento em Lotes](https://github.com)**
+  * Automação em **Python (Pandas, NumPy, Requests, SQLite3)** com leitura escalável em blocos (`chunksize`), limpeza via Regex, enriquecimento via API REST e relatórios executivos em Excel.
+
+---
+
+### 🛠️ Stack & Competências Técnicas
+
+* **Dados & Banco de Dados:** SQL Server, T-SQL, SQLite, Neo4J (Bancos de Grafos), Modelagem Star Schema.
+* **Programação & Automação:** Python (`Pandas`, `NumPy`, `Requests`, `OpenPyXL`), APIs REST, Git/GitHub.
+* **Business Intelligence & Analytics:** Power BI, DAX, Power Query (Linguagem M), Excel Avançado.
+* **Cloud & Metodologias:** AWS Certified Cloud Practitioner, Scrum, Gestão de Projetos (PMO), SAP BTP / S/4 HANA.
+
+---
+
+### 🎓 Formação & Certificações Principais
+
+* **Bacharelado em Engenharia da Computação** — Univesp *(em andamento)*
+* **Tecnólogo em Automação Industrial** — Estácio *(concluído)*
+* **AWS Certified Cloud Practitioner** — Amazon Web Services *(10/2025)*
+* **Formação em Banco de Dados, Back-End e IA Generativa** — Senai Ipiranga
+
+---
+
+### 🚗 Um pouco mais sobre mim
+Além de tecnologia e análise de dados, gosto de tênis de mesa, cinema e sou entusiasta de carros clássicos — cuido de dois "pets de 4 rodas": um **Onix 2020** e um **Passat 1976**!
+
+📫 **Vamos nos conectar?** [LinkedIn](https://linkedin.com) • `ricjames_32@hotmail.com`
+
 
 
